@@ -1,0 +1,2 @@
+# my-details
+detail specify
